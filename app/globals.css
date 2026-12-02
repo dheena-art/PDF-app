@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #131518;
+  --ink-elevated: #1c1f24;
+  --ink-border: #2a2e35;
+  --paper: #f6f5f0;
+  --surface: #ffffff;
+  --surface-muted: #eeece5;
+  --border-subtle: #e2dfd6;
+  --text-primary: #141619;
+  --text-secondary: #5a606b;
+  --lime: #b7f34d;
+  --lime-ink: #274005;
+  --lime-tint: #effad3;
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Georgia", "Cambria", "Times New Roman", Times, serif;
+  --font-mono: "Cascadia Code", "Consolas", ui-monospace, SFMono-Regular, monospace;
+}
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-code {
+  font-family: var(--font-mono);
+}
+
+/* Subtle engineering notebook grid for technical headers */
+.notebook-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 22, 25, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 22, 25, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
